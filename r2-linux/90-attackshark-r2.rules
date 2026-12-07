@@ -1,0 +1,19 @@
+# udev-правила для настройки устройств без root.
+# Установка:
+#   sudo cp 90-attackshark-r2.rules /etc/udev/rules.d/
+#   sudo udevadm control --reload-rules && sudo udevadm trigger
+# После этого ПЕРЕПОДКЛЮЧИТЕ приёмник/мышь/клавиатуру один раз.
+
+# --- ATTACK SHARK R2, ревизия RY6601 (то, что реально поддержано) ---
+# 2.4 ГГц приёмник
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3151", ATTRS{idProduct}=="503d", MODE="0660", TAG+="uaccess"
+# провод / «родная» личность
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3151", ATTRS{idProduct}=="5043", MODE="0660", TAG+="uaccess"
+
+# --- ATTACK SHARK R2, ревизия PAN1080 (другой протокол; доступ нужен для диагностики) ---
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3151", ATTRS{idProduct}=="4026", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="3151", ATTRS{idProduct}=="402d", MODE="0660", TAG+="uaccess"
+
+# --- Redragon K552RGB-1 (Microdia / SONiX, 0c45:5104) ---
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="0c45", ATTRS{idProduct}=="5104", MODE="0660", TAG+="uaccess"
+SUBSYSTEM=="usb",    ATTR{idVendor}=="0c45",  ATTR{idProduct}=="5104", MODE="0660", TAG+="uaccess"

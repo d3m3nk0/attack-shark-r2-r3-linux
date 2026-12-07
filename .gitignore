@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Установщики штатного драйвера — не публикуем
+/*.exe
+
+# Отчёты и образцы с живой машины
+/_incoming/
+r2-check-*.txt
+r2-diag.txt
+r2-backup-*.json
+
+# Одноразовые скрипты и картинки в _tools
+/_tools/*
+!/_tools/README.md
+!/_tools/make_*.py
+!/_tools/shoot_r2gui.py
+!/_tools/test_*.py
+!/_tools/cat-source.png
+!/_tools/mascot-preview.png
+
+# Снимки и мусор в корне
+/*.png
+Thumbs.db
+desktop.ini
+.DS_Store
