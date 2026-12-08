@@ -5,7 +5,7 @@
 копируются на шару `\\192.168.1.12\Obmen-linux\r2` (папки `r2-linux` и
 `_tools`).
 
-Репозиторий: <https://github.com/d3m3nk0/attack-shark-r2-linux> (ветка
+Репозиторий: <https://github.com/d3m3nk0/attack-shark-r2-r3-linux> (ветка
 `main`, тег `v0.1.0`). README русский — `README.md`, английский —
 `README.en.md`.
 

@@ -1,8 +1,8 @@
 **Русский** · [English](README.en.md)
 
-![ATTACK SHARK R2 на Linux](r2-linux/docs/screenshots/gui-home.png)
+![ATTACK SHARK R2/R3 на Linux](r2-linux/docs/screenshots/gui-home.png)
 
-# R2 на Linux
+# R2 / R3 на Linux
 
 **Настройка мышей Attack Shark R2 / R3 и клавиатуры Redragon K552RGB-1
 на Linux Mint.** Без Wine, без облака, без root после установки — и с котом.
@@ -50,8 +50,8 @@ DPI — всё с чтением обратно и возвратом исход
 ## Быстрый старт
 
 ```bash
-git clone https://github.com/d3m3nk0/attack-shark-r2-linux
-cd attack-shark-r2-linux/r2-linux
+git clone https://github.com/d3m3nk0/attack-shark-r2-r3-linux
+cd attack-shark-r2-r3-linux/r2-linux
 
 bash check.sh                 # что видно и читается, ничего не меняет
 sudo bash install.sh          # r2ctl + r2gui + udev-правило

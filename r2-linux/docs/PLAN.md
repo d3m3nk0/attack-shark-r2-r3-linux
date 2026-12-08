@@ -131,7 +131,7 @@
 ## 3. Этап C — качество и история (2–4 ч) `[ ]`
 
 - **C1. git:** `[x]` сделано 8 декабря — репозиторий
-  `github.com/d3m3nk0/attack-shark-r2-linux`, `.gitignore`, тег `v0.1.0`,
+  `github.com/d3m3nk0/attack-shark-r2-r3-linux`, `.gitignore`, тег `v0.1.0`,
   двуязычный README (`README.md` и `README.en.md`).
 - **C2. Один вход для тестов:** `_tools/test_all.py` (или `bash test.sh`),
   который гоняет `test_gui`, `test_shortcut`, `test_devices` и печатает

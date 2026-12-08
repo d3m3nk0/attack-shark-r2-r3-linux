@@ -1,8 +1,8 @@
 [Русский](README.md) · **English**
 
-![ATTACK SHARK R2 on Linux](r2-linux/docs/screenshots/gui-home.png)
+![ATTACK SHARK R2/R3 on Linux](r2-linux/docs/screenshots/gui-home.png)
 
-# R2 on Linux
+# R2 / R3 on Linux
 
 **Configure Attack Shark R2 / R3 mice and the Redragon K552RGB-1 keyboard
 on Linux Mint.** No Wine, no cloud, no root after installation — and a cat.
@@ -51,8 +51,8 @@ Every write is verified by reading back. Factory reset and firmware update are
 ## Quick start
 
 ```bash
-git clone https://github.com/d3m3nk0/attack-shark-r2-linux
-cd attack-shark-r2-linux/r2-linux
+git clone https://github.com/d3m3nk0/attack-shark-r2-r3-linux
+cd attack-shark-r2-r3-linux/r2-linux
 
 bash check.sh                 # what is visible and readable, changes nothing
 sudo bash install.sh          # r2ctl + r2gui + udev rule

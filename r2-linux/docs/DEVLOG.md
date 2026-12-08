@@ -244,9 +244,10 @@ README.
   размеры/даты;
 - `r2-check-*.txt` с Mint приходят в `_incoming` — по ним видно, что
   происходит на живом железе;
-- репозиторий: <https://github.com/d3m3nk0/attack-shark-r2-linux> (ветка
-  `main`, тег `v0.1.0`); README в двух языках — `README.md` (русский) и
-  `README.en.md` (английский);
+- репозиторий: <https://github.com/d3m3nk0/attack-shark-r2-r3-linux>
+  (ветка `main`, тег `v0.1.0`; переименован 8 декабря из
+  `attack-shark-r2-linux`, старый адрес GitHub перенаправляет); README в
+  двух языках — `README.md` (русский) и `README.en.md` (английский);
 - в корне проекта лежит `AGENTS.md` — короткая памятка для новой сессии:
   прочитать DEVLOG и PLAN, прогнать тесты, синхронизировать на шару.
 
