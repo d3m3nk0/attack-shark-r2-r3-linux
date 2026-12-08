@@ -1,3 +1,5 @@
+**Русский** · [English](README.en.md)
+
 ![ATTACK SHARK R2 на Linux](r2-linux/docs/screenshots/gui-home.png)
 
 # R2 на Linux
